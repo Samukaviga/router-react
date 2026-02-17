@@ -1,0 +1,44 @@
+
+.products {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; 
+    gap: 15px;
+    border: 1px solid gray;
+    border-radius: 8px;
+    padding: 40px 0px;
+    margin: auto 20px;
+   
+}
+
+ul li {
+    background-color: rgb(146, 96, 38);
+    padding: 20px 40px;
+    border-radius: 8px;
+    border-bottom: 1px solid gray;
+    color: rgb(243, 238, 238);
+    list-style: none;
+    margin-left: 35px;
+    
+}
+
+.product-title {
+    font-size: 20px;
+    
+}
+
+.product-price {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.product-price-number {
+    color: rgb(154, 221, 154);
+}

@@ -1,0 +1,28 @@
+
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    background-color: beige;
+    padding: 20px ;
+    border-top: 2px solid gray;
+    border-bottom: 2px solid gray;
+    margin-bottom: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 1.3em;
+    font-weight: 600;
+    transition: 500ms;
+}
+
+nav a:hover {
+    color: gray;
+}
+
+.active {
+    color: rgb(199, 196, 196);
+}

@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Camisa",
+      "price": 59.9
+    },
+    {
+      "id": "2",
+      "name": "Calça vermelha",
+      "price": 90
+    },
+    {
+      "id": "3",
+      "name": "Tênis esportivo",
+      "price": 199.9
+    },
+    {
+      "id": "4",
+      "name": "Jaqueta jeans",
+      "price": 149.9
+    },
+    {
+      "id": "5",
+      "name": "Bermuda preta",
+      "price": 79.9
+    },
+    {
+      "id": "6",
+      "name": "Moletom com capuz",
+      "price": 129.9
+    },
+    {
+      "id": "7",
+      "name": "Boné",
+      "price": 39.9
+    },
+    {
+      "id": "8",
+      "name": "Meia esportiva",
+      "price": 19.9
+    },
+    {
+      "id": "f3df",
+      "name": "teste",
+      "price": "22"
+    },
+    {
+      "id": "40b4",
+      "name": "capa de chuva",
+      "price": "50.50"
+    },
+    {
+      "id": "9bab",
+      "name": "teste 2",
+      "price": "22"
+    },
+    {
+      "id": "06c7",
+      "name": "",
+      "price": ""
+    },
+    {
+      "id": "731a",
+      "name": "ss",
+      "price": "22"
+    },
+    {
+      "id": "9c5b",
+      "name": "teste",
+      "price": "20"
+    },
+    {
+      "id": "bb2f",
+      "name": "testr",
+      "price": "222"
+    },
+    {
+      "id": "fa19",
+      "name": "teste",
+      "price": "22"
+    }
+  ]
+}
